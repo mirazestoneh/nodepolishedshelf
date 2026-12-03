@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void shift_right() {
-    unsigned int n = 256u;
-    unsigned int shifted = n >> 3;
-    (void)shifted;
-}
-
 void min_of_two() {
     int a = 33, b = 57;
     int m = (a < b) ? a : b;
@@ -19,28 +13,14 @@ void sum_squares() {
     (void)acc;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 extern "C" int vivid_kite();
-extern "C" void eager_vale();
-extern "C" void golden_harbor();
-extern "C" void still_summit();
-extern "C" void still_hollow();
+extern "C" void quiet_maple();
+extern "C" void quiet_beacon();
 
 int main() {
-    shift_right();
     min_of_two();
     sum_squares();
-    pick_max();
-    eager_vale();
-    golden_harbor();
-    still_summit();
-    still_hollow();
+    quiet_maple();
+    quiet_beacon();
     return vivid_kite();
 }
